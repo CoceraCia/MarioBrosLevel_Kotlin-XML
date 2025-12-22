@@ -121,7 +121,7 @@ app/
 
 ## Author
 
-- **Miguel Cocera**
+- **Cocera Cia**
 - Academic project developed in Android Studio 🎓
 
 
