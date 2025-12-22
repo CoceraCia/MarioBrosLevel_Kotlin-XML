@@ -110,7 +110,12 @@ app/
 - **Platform:** Android  
 - **Game Type:** 2D  
 - **Graphics:** Image-based sprites  
-- **Audio:** Sound effects using raw resources  
+- **Audio:** Sound effects using raw resources
+
+---
+
+## 📽️ Video Demo
+[![Demo Short](https://img.youtube.com/vi/sje7xlV-nJs/maxresdefault.jpg)](https://youtube.com/shorts/sje7xlV-nJs?si=9hiEd18sqK3ja9KJ)
 
 ---
 
@@ -118,5 +123,6 @@ app/
 
 - **Miguel Cocera**
 - Academic project developed in Android Studio 🎓
+
 
 
